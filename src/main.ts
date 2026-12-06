@@ -109,7 +109,7 @@ app.route("/signup")
   .get((req, res): void => {
     res.render("signup", {
       title: "Signup | DevPuzzles",
-      usernamePH: faker.internet.userName(),
+      usernamePH: faker.internet.username(),
       namePH: faker.person.fullName(),
       user: req.user
 
