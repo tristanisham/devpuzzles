@@ -4,7 +4,7 @@
   "main": "dist/main.js",
   "version": "v0.0.1",
   "dependencies": {
-    "@faker-js/faker": "^8.4.1",
+    "@faker-js/faker": "^10.6.0",
     "@prisma/client": "^5.10.2",
     "bcrypt": "^6.0.0",
     "body-parser": "^1.20.9",
@@ -14,7 +14,7 @@
     "dotenv": "^16.4.5",
     "express": "^4.22.3",
     "express-fileupload": "^1.5.0",
-    "express-handlebars": "^7.1.2",
+    "express-handlebars": "^9.0.6",
     "express-rate-limit": "^8.6.1",
     "fastest-levenshtein": "^1.0.16",
     "helmet": "^7.1.0",
@@ -48,5 +48,10 @@
     "build": "npx tsc",
     "watch": "NODE_ENV='development' npx nodemon .",
     "style": "npx tailwindcss -i tailwind.css -o public/style.css --watch --minify"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.5"
+    }
   }
 }
